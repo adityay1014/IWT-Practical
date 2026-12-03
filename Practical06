@@ -1,0 +1,26 @@
+<html>
+<head>
+    <title>Validated Student Registration</title>
+</head>
+<body>
+  <h2>Student Registration Form</h2>
+  <form action="#" method="post">
+    <label>Full Name:</label>
+    <input type="text" name="name" required minlength="3" maxlength="40" value="Aditya Yadav"><br><br>
+
+    <label>University Email:</label>
+    <input type="email" name="email" required value="aditya1014.becse26@chitkara.edu.in"><br><br>
+
+    <label>Roll Number (10 digits):</label>
+    <input type="text" name="roll" pattern="[0-9]{10}" title="Enter 10 digits" required value="2610991014"><br><br>
+
+    <label>Age (17 to 25):</label>
+    <input type="number" name="age" min="17" max="25" required value="17"><br><br>
+
+    <label>Password (min 6 chars):</label>
+    <input type="password" name="pwd" minlength="6" required value="pass123"><br><br>
+
+    <button type="submit">Submit Registration</button>
+  </form>
+</body>
+</html>
