@@ -1,0 +1,23 @@
+<html>
+<head>
+  <title>Personal Profile</title>
+</head>
+<body>
+  <!-- Main Heading -->
+  <h1>Aditya Yadav</h1>
+  <h3>B.E. Computer Science and Engineering (1st Semester)</h3>
+  <hr>
+
+  <h2>About Me</h2>
+  <p>Hello! I am a <b>1st-semester CSE student</b> at <i>Chitkara University, Punjab</i>.
+  I enjoy learning <u>HTML5, CSS3, and C programming</u>. My goal is to build clean and useful websites.</p>
+
+  <h2>Academic Details</h2>
+  <p><strong>Course:</strong> Introduction to Web Technologies (26CSE0106)<br>
+  <strong>Batch:</strong> 2026<br>
+  
+
+  <h2>Useful Links</h2>
+  <p>Visit <a href="https://www.chitkara.edu.in" target="_blank">Chitkara University Website</a> </p>
+</body>
+</html>
