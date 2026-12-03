@@ -1,0 +1,29 @@
+<html>
+<head>
+  <title>Student Registration Portal</title>
+</head>
+<body>
+  <h2>Online Student Registration Form</h2>
+  <form action="#" method="post">
+    <label>Full Name:</label> <input type="text" name="fullname" placeholder="Enter your name"><br><br>
+    <label>Password:</label> <input type="password" name="pwd" placeholder="Create password"><br><br>
+    <label>Gender:</label>
+    <input type="radio" name="gender" value="Male" checked> Male
+    <input type="radio" name="gender" value="Female"> Female<br><br>
+    <label>Interests:</label>
+    <input type="checkbox" name="skill" value="HTML" checked> HTML5
+    <input type="checkbox" name="skill" value="CSS"> CSS3
+    <input type="checkbox" name="skill" value="C"> C Programming<br><br>
+    <label>Branch:</label>
+    <select name="branch">
+      <option>B.E. CSE</option>
+      <option>B.E. CSE (AI)</option>
+      <option>B.E. ECE</option>
+    </select><br><br>
+    <label>Address:</label><br>
+    <textarea name="address" rows="3" cols="35" placeholder="Enter address"></textarea><br><br>
+    <input type="submit" value="Register">
+    <input type="reset" value="Reset">
+  </form>
+</body>
+</html>
