@@ -1,0 +1,45 @@
+<html>
+<head>
+  <title>CSE Department</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; }
+    header, footer { background: #2c3e50; color: white; padding: 12px 16px; }
+    nav { background: #34495e; padding: 8px 16px; }
+    nav a { color: white; margin-right: 15px; text-decoration: none; font-size: 13px; }
+    .container { display: flex; padding: 14px; gap: 16px; }
+    section { flex: 3; }
+    aside { flex: 1; background: #f2f4f7; padding: 10px; border-left: 3px solid #2c3e50; }
+    article { border: 1px solid #ddd; padding: 10px; margin-bottom: 10px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Department of Computer Science &amp; Engineering</h1>
+  </header>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#programs">Programs</a>
+    <a href="#notices">Notices</a>
+  </nav>
+  <div class="container">
+    <section id="about">
+      <article>
+        <h2>About the Department</h2>
+        <p>The CSE department offers B.E. Computer Science and Engineering with focus on programming, web technologies, and practical lab sessions.</p>
+      </article>
+      <article id="programs">
+        <h2>Core Subjects (1st Semester)</h2>
+<p>Introduction to Web Technologies (26CSE0106), SPC , and LAC.</p>
+      </article>
+    </section>
+    <aside id="notices">
+      <h3>Latest Notices</h3>
+      <p>1. IWT Lab Practical submission next week.</p>
+      <p>2. Coding workshop on Friday at 2:00 PM.</p>
+    </aside>
+  </div>
+  <footer>
+    <p> 2026 Department of CSE, Chitkara University</p>
+  </footer>
+</body>
+</html>
