@@ -1,0 +1,21 @@
+<html>
+<head>
+  <title>CSS Selectors &amp; Specificity</title>
+  <style>
+    body { font-family: Verdana, sans-serif; color: #333; } /* Inherited */
+    p { color: #555; } /* Element selector */
+    .highlight { color: #0d47a1; font-weight: bold; } /* Class selector */
+    #student-name { color: #1b5e20; font-size: 22px; } /* ID selector (highest specificity) */
+    input[type="email"] { border: 2px solid #0d47a1; padding: 4px; } /* Attribute selector */
+    .card > p { background: #f1f8e9; padding: 6px; } /* Combined child selector */
+  </style>
+</head>
+<body>
+  <h1 id="student-name" class="highlight">Aditya Yadav - Student Profile</h1>
+  <div class="card">
+    <p>Branch: B.E. Computer Science &amp; Engineering (1st Semester)</p>
+    <p class="highlight">Roll No: 2610991014 (Styled via Class Selector)</p>
+  </div>
+  <label>Email: </label><input type="email" value="aditya26@chitkara.edu.in">
+</body>
+</html>
