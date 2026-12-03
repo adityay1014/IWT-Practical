@@ -1,0 +1,30 @@
+<html>
+<head>
+  <title>Campus Cafe Menu - Flexbox</title>
+  <style>
+    .menu-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      margin-top: 12px;
+    }
+    .item {
+      flex: 1 1 210px;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      padding: 12px;
+      background: #fffdf7;
+    }
+    .tag { color: #d84315; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <h2>Campus Cafe Food Menu</h2>
+  <div class="menu-container">
+    <div class="item"><h4>Veg Sandwich</h4><p>Grilled bread with fresh veggies and cheese.</p><span class="tag">Rs. 60</span></div>
+    <div class="item"><h4>Cold Coffee</h4><p>Chilled espresso blended with milk and ice cream.</p><span class="tag">Rs. 80</span></div>
+    <div class="item"><h4>Masala Dosa</h4><p>Crispy dosa served with sambar and chutney.</p><span class="tag">Rs. 90</span></div>
+  </div>
+</body>
+</html>
