@@ -1,0 +1,23 @@
+<html>
+<head>
+  <title>Pseudo-Classes &amp; Pseudo-Elements</title>
+  <style>
+    .notice-title::before { content: "[NEW] "; color: #c62828; font-weight: bold; }
+    .notice-title::after { content: " (Updated)"; color: #2e7d32; font-size: 12px; }
+    ul li:first-child { font-weight: bold; color: #0d47a1; }
+    ul li:nth-child(even) { background: #f1f3f4; padding: 4px; }
+    a.btn-link { display: inline-block; padding: 6px 12px; background: #1565c0; color: white; text-decoration: none; border-radius: 4px; }
+    a.btn-link:hover { background: #0d47a1; }
+  </style>
+</head>
+<body>
+  <h2 class="notice-title">Semester Examination Guidelines</h2>
+  <ul>
+    <li>Bring your university ID card to the exam hall.</li>
+    <li>Complete all 24 IWT practical experiments before viva.</li>
+    <li>Submit the lab file in the prescribed format.</li>
+    <li>Check seating plan on the student portal.</li>
+  </ul>
+  <a href="#" class="btn-link">Download Date Sheet</a>
+</body>
+</html>
