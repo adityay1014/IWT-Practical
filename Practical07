@@ -1,0 +1,31 @@
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Online college course page for Introduction to Web Technologies 26CSE0106 covering HTML5, CSS3,.">
+  <meta name="keywords" content="Web Technologies, HTML5, CSS3, Bootstrap, Chitkara University, 26CSE0106">
+  <meta name="author" content="CSE Department">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <title>Introduction to Web Technologies | Online Course</title>
+</head>
+<body>
+  <header>
+    <h1>Introduction to Web Technologies (26CSE0106)</h1>
+    <p>Learn HTML5, CSS3, UI/UX Design,</p>
+  </header>
+  <main>
+    <section>
+      <h2>Course Overview</h2>
+      <p>This 1st-semester course builds foundational web development skills using semantic HTML5, responsive CSS3 layouts, and basic SEO practices.</p>
+    </section>
+    <section>
+      <h2>SEO Practices Used on This Page</h2>
+      <ul>
+        <li>Unique and descriptive &lt;title&gt; tag</li>
+        <li>Meta description and keywords tags</li>
+        <li>Proper heading hierarchy (&lt;h1&gt; to &lt;h2&gt;) and semantic tags</li>
+      </ul>
+    </section>
+  </main>
+  <footer><p>Department of CSE - 2026</p></footer>
+</body>
+</html>
