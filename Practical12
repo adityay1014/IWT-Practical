@@ -1,0 +1,26 @@
+<html>
+<head>
+  <title>Service Card - CSS Box Model</title>
+  <style>
+    * { box-sizing: border-box; }
+    .card-box {
+      width: 300px;
+      padding: 18px;
+      margin: 16px auto;
+      border: 2px solid #2c3e50;
+      background-color: #f8f9fa;
+      border-radius: 8px;
+    }
+    .price { color: #1b5e20; font-size: 18px; font-weight: bold; margin: 8px 0; }
+    .btn { background: #2c3e50; color: white; padding: 8px 14px; border: none; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <div class="card-box">
+    <h3>Web Design Starter Pack</h3>
+    <p>Includes 5 responsive HTML5 pages, CSS3 styling, and basic SEO setup.</p>
+    <div class="price">Rs. 2,499</div>
+    <button class="btn">Choose Plan</button>
+  </div>
+</body>
+</html>
