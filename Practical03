@@ -1,0 +1,35 @@
+<html>
+<head>
+  <title>Course Information - 26CSE0106</title>
+</head>
+<body>
+  <h1>Introduction to Web Technologies (26CSE0106)</h1>
+  <p><a href="#syllabus">Syllabus</a> | <a href="#schedule">Evaluation Scheme</a></p>
+
+  <h2 id="syllabus">Course Units (Nested List)</h2>
+  <ol>
+    <li>Web Fundamentals
+      <ul>
+        <li>Client-Server Architecture</li>
+        <li>HTTP/HTTPS &amp; DNS</li>
+      </ul>
+    </li>
+    <li>HTML5 &amp; CSS3
+      <ul>
+        <li>Semantic Elements, Forms, and Tables</li>
+        <li>Flexbox, Media Queries, and Animations</li>
+      </ul>
+    </li>
+    <li>Bootstrap 5 &amp; Deployment</li>
+  </ol>
+
+  <h2 id="schedule">Evaluation Table</h2>
+  <table border="1" cellpadding="6" cellspacing="0">
+    <tr><th>Component</th><th>Syllabus Covered</th><th>Max Marks</th><th>Weightage</th></tr>
+    <tr><td>CAT 1</td><td>Lectures 1 - 7</td><td>25</td><td>25%</td></tr>
+    <tr><td>CAT 2</td><td>Lectures 8 - 15</td><td>25</td><td>25%</td></tr>
+    <tr><td>CAT 3</td><td>Lectures 16 - 23</td><td>25</td><td>25%</td></tr>
+    <tr><td>CAT 4 / CAT 5</td><td>Lectures 1 - 30</td><td>25</td><td>25%</td></tr>
+  </table>
+</body>
+</html>
