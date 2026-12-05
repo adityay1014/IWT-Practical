@@ -1,0 +1,11 @@
+Theory:
+A responsive college event webpage containing multiple images and CSS files was tested across Google Chrome, Mozilla Firefox, and Microsoft Edge at desktop (1366px), tablet (768px), and mobile (375px) viewports using DevTools Device Toolbar.
+Compatibility & Performance Issues Found:
+1. Uncompressed PNG banner image (2.4 MB) slowed down page loading on mobile networks.
+2. Multiple separate CSS files increased the number of HTTP requests.
+3. Images below the fold loaded immediately instead of lazy loading.
+
+Optimizations Applied:
+1. Converted and compressed images to WebP/optimized JPEG format (reduced size from 2.4 MB to 145 KB).
+2. Added loading="lazy" and explicit width/height attributes to <img> tags to prevent layout shift.
+3. Combined and minified CSS into a single style.min.css file.
