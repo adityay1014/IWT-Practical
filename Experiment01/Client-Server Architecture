@@ -1,4 +1,6 @@
-Client-Server Architecture is a basic network model used on the World Wide Web. In this model, the client (usually a web browser like Google Chrome or Firefox) sends a request over the internet, and the server receives the request, processes it, and sends back a response.
+Aim: Explain Client–Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools
+
+Theory: Client-Server Architecture is a basic network model used on the World Wide Web. In this model, the client (usually a web browser like Google Chrome or Firefox) sends a request over the internet, and the server receives the request, processes it, and sends back a response.
 1. Client: The user's device or browser that requests web pages, images, or data using HTTP or HTTPS.
 2. Network: The internet connection that carries the HTTP request from the client to the server and brings back the response.
 3. Server: A remote computer that hosts website files and databases. It listens for incoming requests and returns the requested resource along with an HTTP status code (such as 200 OK or 404 Not Found).
