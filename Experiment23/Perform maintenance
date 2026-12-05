@@ -1,0 +1,8 @@
+Theory:
+
+Website maintenance ensures that a deployed website stays accurate, error-free, accessible, and responsive after launch.
+Maintenance Tasks Performed on the Deployed GitHub Pages Site:
+1. Content Update: Updated the semester notice board in index.html with the latest CAT-4/CAT-5 schedule and committed changes to the main branch.
+2. Broken Link Check: Tested all internal and external hyperlinks; replaced a dead syllabus link with the working URL.
+3. Code Validation: Re-ran W3C HTML Validator and CSS Validator after updates to confirm 0 errors and 0 warnings.
+4. Accessibility & Responsiveness Audit: Verified alt texts, form labels, color contrast, and tested layout breakpoints at 375px (mobile), 768px (tablet), and 1280px (desktop) in Chrome DevTools.
