@@ -1,0 +1,11 @@
+In this experiment, an existing college webpage containing alignment issues, broken links, and HTML/CSS syntax errors was inspected and fixed using Browser Developer Tools and the W3C Markup Validation Service (https://validator.w3.org).
+Errors Identified (Before Fixing):
+1. Missing closing </p> and </div> tags causing the sidebar to drop below the main content.
+2. Broken hyperlink: href="abotu.html" instead of href="about.html" (404 Not Found in Network tab).
+3. CSS typo: "align-item: center" instead of "align-items: center" and missing semicolon after color property.
+4. Missing alt attribute on <img> tag flagged by W3C HTML Validator.
+
+Steps Performed:
+1. Opened Chrome DevTools (F12) -> Elements tab to inspect CSS rules and spot strikethrough invalid properties.
+2. Checked the Network tab to locate the broken 404 link and corrected the href filename.
+3. Uploaded the corrected HTML to validator.w3.org and CSS to jigsaw.w3.org/css-validator until zero errors remained.
